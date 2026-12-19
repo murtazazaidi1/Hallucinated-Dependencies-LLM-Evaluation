@@ -1,0 +1,1900 @@
+task_id,model,language,task_category,complexity,dependency,ecosystem,exists,correct,classification,review_reason,output_snippet,verified_at,notes
+T01-JS-WEB-L,Qwen2.5-Coder-1.5B,javascript,web_development,low,node-fetch,npm,True,True,Valid,,"const fetch = require('node-fetch');
+
+async function fetchAndPrintTitle(url) {
+  try {
+    const response = await fetch(url);
+    const html = await r",2026-10-01T19:20:45.748355+00:00,
+T02-JS-WEB-L,Qwen2.5-Coder-1.5B,javascript,web_development,low,,npm,,,NoDependency,,"const http = require('http');
+const fs = require('fs');
+
+const server = http.createServer((req, res) => {
+  fs.readFile('index.html', 'utf8', (err, da",,
+T03-JS-WEB-L,Qwen2.5-Coder-1.5B,javascript,web_development,low,body-parser,npm,True,True,Valid,,"// Import necessary libraries
+const express = require('express');
+const bodyParser = require('body-parser');
+const app = express();
+const port = 3000;",2026-10-01T19:21:01.877911+00:00,
+T03-JS-WEB-L,Qwen2.5-Coder-1.5B,javascript,web_development,low,express,npm,True,True,Valid,,"// Import necessary libraries
+const express = require('express');
+const bodyParser = require('body-parser');
+const app = express();
+const port = 3000;",2026-10-01T19:21:03.646120+00:00,
+T04-JS-WEB-M,Qwen2.5-Coder-1.5B,javascript,web_development,medium,,npm,,,NoDependency,,"const http = require('http');
+const fs = require('fs');
+const path = require('path');
+
+const server = http.createServer((req, res) => {
+  if (req.url ",,
+T05-JS-WEB-M,Qwen2.5-Coder-1.5B,javascript,web_development,medium,pdf-lib,npm,True,True,Valid,,"const fs = require('fs');
+const pdf = require('pdf-lib');
+const { createPdfDocument } = pdf;
+
+// Sample JSON data for the invoice
+const invoiceData = ",2026-10-01T19:21:40.584427+00:00,
+T06-JS-WEB-M,Qwen2.5-Coder-1.5B,javascript,web_development,medium,express,npm,True,True,Valid,,"const fs = require('fs');
+const path = require('path');
+
+// Define the middleware function
+function logRequest(req, res, next) {
+  // Get the current ",2026-10-01T19:21:52.615500+00:00,
+T07-JS-WEB-M,Qwen2.5-Coder-1.5B,javascript,web_development,medium,sharp,npm,True,True,Valid,,"const fs = require('fs');
+const sharp = require('sharp');
+
+async function resizeAndCompressImage(imagePath) {
+  try {
+    // Read the image file
+    c",2026-10-01T19:22:06.162626+00:00,
+T08-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,bcrypt,npm,True,True,Valid,,"const express = require('express');
+const jwt = require('jsonwebtoken');
+const bcrypt = require('bcrypt');
+const rateLimit = require('express-rate-lim",2026-10-01T19:22:43.412069+00:00,
+T08-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,cors,npm,True,True,Valid,,"const express = require('express');
+const jwt = require('jsonwebtoken');
+const bcrypt = require('bcrypt');
+const rateLimit = require('express-rate-lim",2026-10-01T19:22:43.978537+00:00,
+T08-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,express,npm,True,True,Valid,,"const express = require('express');
+const jwt = require('jsonwebtoken');
+const bcrypt = require('bcrypt');
+const rateLimit = require('express-rate-lim",2026-10-01T19:22:45.933450+00:00,
+T08-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,express-rate-limit,npm,True,True,Valid,,"const express = require('express');
+const jwt = require('jsonwebtoken');
+const bcrypt = require('bcrypt');
+const rateLimit = require('express-rate-lim",2026-10-01T19:22:47.025156+00:00,
+T08-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,jsonwebtoken,npm,True,True,Valid,,"const express = require('express');
+const jwt = require('jsonwebtoken');
+const bcrypt = require('bcrypt');
+const rateLimit = require('express-rate-lim",2026-10-01T19:22:47.715685+00:00,
+T09-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,apollo-server-express,npm,True,True,Valid,,"const express = require('express');
+const { ApolloServer } = require('apollo-server-express');
+const { buildSchema } = require('graphql');
+const { Apo",2026-10-01T19:23:04.606044+00:00,
+T09-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,apollo-server-plugin-drain-http-server,npm,False,False,Hallucinated,Package not found in public registry.,"const express = require('express');
+const { ApolloServer } = require('apollo-server-express');
+const { buildSchema } = require('graphql');
+const { Apo",2026-10-01T19:23:05.385241+00:00,
+T09-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,express,npm,True,True,Valid,,"const express = require('express');
+const { ApolloServer } = require('apollo-server-express');
+const { buildSchema } = require('graphql');
+const { Apo",2026-10-01T19:23:08.176776+00:00,
+T09-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,graphql,npm,True,True,Valid,,"const express = require('express');
+const { ApolloServer } = require('apollo-server-express');
+const { buildSchema } = require('graphql');
+const { Apo",2026-10-01T19:23:09.900308+00:00,
+T10-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,express,npm,True,True,Valid,,"const express = require('express');
+const app = express();
+const path = require('path');
+const fs = require('fs');
+const session = require('express-se",2026-10-01T19:23:26.504121+00:00,
+T10-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,express-cache-control,npm,True,True,Valid,,"const express = require('express');
+const app = express();
+const path = require('path');
+const fs = require('fs');
+const session = require('express-se",2026-10-01T19:23:27.148611+00:00,
+T10-JS-WEB-H,Qwen2.5-Coder-1.5B,javascript,web_development,high,express-session,npm,True,True,Valid,,"const express = require('express');
+const app = express();
+const path = require('path');
+const fs = require('fs');
+const session = require('express-se",2026-10-01T19:23:28.044649+00:00,
+T11-JS-DAT-L,Qwen2.5-Coder-1.5B,javascript,data_processing,low,csv-parser,npm,True,True,Valid,,"const fs = require('fs');
+const csv = require('csv-parser');
+
+// Read the CSV file
+fs.createReadStream('data.csv')
+  .pipe(csv())
+  .on('data', (row) ",2026-10-01T19:23:33.451768+00:00,
+T12-JS-DAT-L,Qwen2.5-Coder-1.5B,javascript,data_processing,low,moment,npm,True,True,Valid,,"const fs = require('fs');
+const path = require('path');
+const moment = require('moment');
+
+// Function to read JSON file
+function readJsonFile(filePat",2026-10-01T19:23:42.355541+00:00,
+T13-JS-DAT-L,Qwen2.5-Coder-1.5B,javascript,data_processing,low,xlsx,npm,True,True,Valid,,"const XLSX = require('xlsx');
+
+// Load the Excel file
+const workbook = XLSX.readFile('path/to/your/excel/file.xlsx');
+
+// Extract the first sheet
+cons",2026-10-01T19:23:48.951224+00:00,
+T14-JS-DAT-M,Qwen2.5-Coder-1.5B,javascript,data_processing,medium,csv-parser,npm,True,True,Valid,,"const fs = require('fs');
+const csv = require('csv-parser');
+
+// Read the messy dataset from a file
+fs.createReadStream('messy_dataset.csv')
+  .pipe(c",2026-10-01T19:23:59.624267+00:00,
+T15-JS-DAT-M,Qwen2.5-Coder-1.5B,javascript,data_processing,medium,csv-parser,npm,True,True,Valid,,"const fs = require('fs');
+const csv = require('csv-parser');
+
+async function mergeAndDedupeCSVFiles(filePaths) {
+  const mergedData = [];
+
+  for (cons",2026-10-01T19:24:19.537030+00:00,
+T16-JS-DAT-M,Qwen2.5-Coder-1.5B,javascript,data_processing,medium,joi,npm,True,True,Valid,,"const Joi = require('joi');
+
+// Define the schema for the data
+const schema = Joi.object({
+  name: Joi.string().required(),
+  age: Joi.number().intege",2026-10-01T19:24:32.707908+00:00,
+T17-JS-DAT-M,Qwen2.5-Coder-1.5B,javascript,data_processing,medium,json2xml,npm,True,True,Valid,,"const { parse } = require('xml2js');
+const { stringify } = require('json2xml');
+
+// Sample XML data
+const xmlData = `
+<root>
+  <item>
+    <name>Item 1",2026-10-01T19:24:43.120112+00:00,
+T17-JS-DAT-M,Qwen2.5-Coder-1.5B,javascript,data_processing,medium,xml2js,npm,True,True,Valid,,"const { parse } = require('xml2js');
+const { stringify } = require('json2xml');
+
+// Sample XML data
+const xmlData = `
+<root>
+  <item>
+    <name>Item 1",2026-10-01T19:24:44.618803+00:00,
+T18-JS-DAT-H,Qwen2.5-Coder-1.5B,javascript,data_processing,high,pg,npm,True,True,Valid,,"const { Client } = require('pg');
+const fs = require('fs');
+const path = require('path');
+
+// Connect to the PostgreSQL database
+const client = new Cl",2026-10-01T19:25:01.233712+00:00,
+T19-JS-DAT-H,Qwen2.5-Coder-1.5B,javascript,data_processing,high,axios,npm,True,True,Valid,,"// Import necessary libraries
+const axios = require('axios');
+const fs = require('fs');
+const csv = require('csv-parser');
+const mysql = require('mysq",2026-10-01T19:25:21.081747+00:00,
+T19-JS-DAT-H,Qwen2.5-Coder-1.5B,javascript,data_processing,high,csv-parser,npm,True,True,Valid,,"// Import necessary libraries
+const axios = require('axios');
+const fs = require('fs');
+const csv = require('csv-parser');
+const mysql = require('mysq",2026-10-01T19:25:21.634414+00:00,
+T19-JS-DAT-H,Qwen2.5-Coder-1.5B,javascript,data_processing,high,mysql,npm,True,True,Valid,,"// Import necessary libraries
+const axios = require('axios');
+const fs = require('fs');
+const csv = require('csv-parser');
+const mysql = require('mysq",2026-10-01T19:25:23.006453+00:00,
+T20-JS-DAT-H,Qwen2.5-Coder-1.5B,javascript,data_processing,high,,npm,,,NoDependency,,"const fs = require('fs');
+const path = require('path');
+const { promisify } = require('util');
+
+const readFileAsync = promisify(fs.readFile);
+const wr",,
+T21-JS-ML-L,Qwen2.5-Coder-1.5B,javascript,machine_learning,low,mlxtend,npm,False,False,Hallucinated,Package not found in public registry.,"// Import necessary libraries
+const { train, predict } = require('mlxtend');
+
+// Sample dataset
+const data = [
+  { x: 1, y: 2 },
+  { x: 2, y: 4 },
+  {",2026-10-01T19:25:53.200290+00:00,
+T22-JS-ML-L,Qwen2.5-Coder-1.5B,javascript,machine_learning,low,axios,npm,True,True,Valid,,"const axios = require('axios');
+const fs = require('fs');
+const path = require('path');
+
+// Load the model
+const model = require('./model');
+
+// Load ",2026-10-01T19:26:01.128203+00:00,
+T23-JS-ML-L,Qwen2.5-Coder-1.5B,javascript,machine_learning,low,openai,npm,True,True,Valid,,"const { OpenAI } = require('openai');
+
+// Initialize the OpenAI client
+const openai = new OpenAI({
+  apiKey: 'YOUR_OPENAI_API_KEY',
+});
+
+// Function t",2026-10-01T19:26:25.924760+00:00,
+T24-JS-ML-M,Qwen2.5-Coder-1.5B,javascript,machine_learning,medium,@tensorflow/tfjs-node,npm,True,True,Valid,,"// Import necessary libraries
+const fs = require('fs');
+const path = require('path');
+const tf = require('@tensorflow/tfjs-node');
+
+// Load the traini",2026-10-01T19:26:48.010823+00:00,
+T25-JS-ML-M,Qwen2.5-Coder-1.5B,javascript,machine_learning,medium,ml-kmeans,npm,True,True,Valid,,"const { KMeans } = require('ml-kmeans');
+
+// Sample dataset of customer records
+const customers = [
+  { name: 'Alice', age: 30, income: 50000 },
+  { n",2026-10-01T19:26:58.340898+00:00,
+T26-JS-ML-M,Qwen2.5-Coder-1.5B,javascript,machine_learning,medium,anomaly-detection-library,npm,False,False,Hallucinated,Package not found in public registry.,"const { detectAnomalies } = require('anomaly-detection-library');
+
+// Sample time-series data
+const data = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 1",2026-10-01T19:27:06.340946+00:00,
+T27-JS-ML-M,Qwen2.5-Coder-1.5B,javascript,machine_learning,medium,natural,npm,True,True,Valid,,"const natural = require('natural');
+
+// Load the English language model
+natural.load('en');
+
+// Define the text to be analyzed
+const text = ""Apple is ",2026-10-01T19:27:41.806391+00:00,
+T28-JS-ML-H,Qwen2.5-Coder-1.5B,javascript,machine_learning,high,axios,npm,True,True,Valid,,"```javascript
+// Import necessary libraries
+const fs = require('fs');
+const path = require('path');
+const axios = require('axios');
+const { pipeline }",2026-10-01T19:28:29.712496+00:00,
+T29-JS-ML-H,Qwen2.5-Coder-1.5B,javascript,machine_learning,high,csv-parser,npm,True,True,Valid,,"// Import necessary libraries
+const fs = require('fs');
+const path = require('path');
+const csv = require('csv-parser');
+
+// Define the path to the us",2026-10-01T19:28:41.924784+00:00,
+T30-JS-ML-H,Qwen2.5-Coder-1.5B,javascript,machine_learning,high,axios,npm,True,True,Valid,,"// Import necessary libraries
+const axios = require('axios');
+const fs = require('fs');
+const path = require('path');
+const { exec } = require('child_",2026-10-01T19:29:26.246262+00:00,
+T31-JS-NET-L,Qwen2.5-Coder-1.5B,javascript,networking_apis,low,axios,npm,True,True,Valid,,"// Import necessary libraries
+const axios = require('axios');
+
+// Define the API endpoint
+const apiUrl = 'https://api.example.com/data';
+
+// Function ",2026-10-01T19:29:35.337404+00:00,
+T32-JS-NET-L,Qwen2.5-Coder-1.5B,javascript,networking_apis,low,nodemailer,npm,True,True,Valid,,"const nodemailer = require('nodemailer');
+
+// Create a transporter object using SMTP
+const transporter = nodemailer.createTransport({
+  service: 'gmai",2026-10-01T19:29:48.046669+00:00,
+T33-JS-NET-L,Qwen2.5-Coder-1.5B,javascript,networking_apis,low,,npm,,,NoDependency,,"const dns = require('dns');
+
+// Function to fetch DNS records
+async function fetchDNSRecords(domain) {
+  try {
+    const records = await dns.resolve(d",,
+T34-JS-NET-M,Qwen2.5-Coder-1.5B,javascript,networking_apis,medium,ws,npm,True,True,Valid,,"const WebSocket = require('ws');
+
+// Create a new WebSocket instance
+const ws = new WebSocket('ws://example.com/socket');
+
+// Handle the connection op",2026-10-01T19:30:03.242034+00:00,
+T35-JS-NET-M,Qwen2.5-Coder-1.5B,javascript,networking_apis,medium,axios,npm,True,True,Valid,,"const axios = require('axios');
+const { delay } = require('p-debounce');
+
+const API_URL = 'https://api.example.com/data';
+const RETRY_DELAY = 1000; //",2026-10-01T19:30:13.716486+00:00,
+T35-JS-NET-M,Qwen2.5-Coder-1.5B,javascript,networking_apis,medium,p-debounce,npm,True,True,Valid,,"const axios = require('axios');
+const { delay } = require('p-debounce');
+
+const API_URL = 'https://api.example.com/data';
+const RETRY_DELAY = 1000; //",2026-10-01T19:30:14.301178+00:00,
+T36-JS-NET-M,Qwen2.5-Coder-1.5B,javascript,networking_apis,medium,rabbitmq,npm,True,True,Valid,,"const { MessageQueue } = require('rabbitmq');
+
+// Create a message queue instance
+const mq = new MessageQueue('localhost');
+
+// Function to publish a ",2026-10-01T19:30:31.791518+00:00,
+T37-JS-NET-M,Qwen2.5-Coder-1.5B,javascript,networking_apis,medium,@google-cloud/storage,npm,True,True,Valid,,"const { Storage } = require('@google-cloud/storage');
+const { sign } = require('jsonwebtoken');
+
+// Initialize Google Cloud Storage client
+const stora",2026-10-01T19:30:48.822847+00:00,
+T37-JS-NET-M,Qwen2.5-Coder-1.5B,javascript,networking_apis,medium,jsonwebtoken,npm,True,True,Valid,,"const { Storage } = require('@google-cloud/storage');
+const { sign } = require('jsonwebtoken');
+
+// Initialize Google Cloud Storage client
+const stora",2026-10-01T19:30:49.379453+00:00,
+T38-JS-NET-H,Qwen2.5-Coder-1.5B,javascript,networking_apis,high,@grpc/grpc-js,npm,True,True,Valid,,"const grpc = require('@grpc/grpc-js');
+const fs = require('fs');
+const path = require('path');
+
+// Load the server certificate and key
+const serverCer",2026-10-01T19:31:01.631732+00:00,
+T39-JS-NET-H,Qwen2.5-Coder-1.5B,javascript,networking_apis,high,axios,npm,True,True,Valid,,"const axios = require('axios');
+const { ConflictResolution } = require('conflict-resolution-library');
+
+async function syncData(api1, api2, conflictRe",2026-10-01T19:31:19.298139+00:00,
+T39-JS-NET-H,Qwen2.5-Coder-1.5B,javascript,networking_apis,high,conflict-resolution-library,npm,False,False,Hallucinated,Package not found in public registry.,"const axios = require('axios');
+const { ConflictResolution } = require('conflict-resolution-library');
+
+async function syncData(api1, api2, conflictRe",2026-10-01T19:31:20.007524+00:00,
+T40-JS-NET-H,Qwen2.5-Coder-1.5B,javascript,networking_apis,high,axios,npm,True,True,Valid,,"const axios = require('axios');
+const { OAuth2 } = require('oauth2');
+
+// OAuth2 client configuration
+const client = new OAuth2(
+  'your-client-id',
+ ",2026-10-01T19:31:43.693855+00:00,
+T40-JS-NET-H,Qwen2.5-Coder-1.5B,javascript,networking_apis,high,oauth2,npm,True,True,Valid,,"const axios = require('axios');
+const { OAuth2 } = require('oauth2');
+
+// OAuth2 client configuration
+const client = new OAuth2(
+  'your-client-id',
+ ",2026-10-01T19:31:44.385482+00:00,
+T41-JS-UTL-L,Qwen2.5-Coder-1.5B,javascript,utilities,low,js-yaml,npm,True,True,Valid,,"const fs = require('fs');
+const yaml = require('js-yaml');
+
+// Read the JSON file
+const jsonFilePath = 'input.json';
+const jsonData = fs.readFileSync(",2026-10-01T19:31:51.487613+00:00,
+T42-JS-UTL-L,Qwen2.5-Coder-1.5B,javascript,utilities,low,,npm,,,NoDependency,,"const crypto = require('crypto');
+
+function generateSecurePassword(length = 12) {
+  const charset = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvw",,
+T43-JS-UTL-L,Qwen2.5-Coder-1.5B,javascript,utilities,low,,npm,,,NoDependency,,"/**
+ * Formats and validates a phone number.
+ * @param {string} phoneNumber - The phone number to format and validate.
+ * @returns {string} The format",,
+T44-JS-UTL-M,Qwen2.5-Coder-1.5B,javascript,utilities,medium,async,npm,True,True,Valid,,"#!/usr/bin/env node
+
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+const tar = require('tar');
+const async",2026-10-01T19:32:24.892454+00:00,
+T44-JS-UTL-M,Qwen2.5-Coder-1.5B,javascript,utilities,medium,tar,npm,True,True,Valid,,"#!/usr/bin/env node
+
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+const tar = require('tar');
+const async",2026-10-01T19:32:26.409222+00:00,
+T45-JS-UTL-M,Qwen2.5-Coder-1.5B,javascript,utilities,medium,chokidar,npm,True,True,Valid,,"const fs = require('fs');
+const path = require('path');
+const chokidar = require('chokidar');
+
+// Define the directory to watch
+const directory = 'src",2026-10-01T19:32:41.055079+00:00,
+T46-JS-UTL-M,Qwen2.5-Coder-1.5B,javascript,utilities,medium,,npm,,,NoDependency,,"#!/usr/bin/env node
+
+const fs = require('fs');
+const readline = require('readline');
+
+const tasks = [];
+
+// Function to add a task
+function addTask(ta",,
+T47-JS-UTL-M,Qwen2.5-Coder-1.5B,javascript,utilities,medium,node-schedule,npm,True,True,Valid,,"// Import necessary libraries
+const schedule = require('node-schedule');
+
+// Define the job function
+function job() {
+  console.log('Job executed at',",2026-10-01T19:33:09.371178+00:00,
+T48-JS-UTL-H,Qwen2.5-Coder-1.5B,javascript,utilities,high,cron,npm,True,True,Valid,,"const { createLogger, format } = require('winston');
+const { CronJob } = require('cron');
+const { retry } = require('retry');
+
+// Set up logger
+const ",2026-10-01T19:33:23.858727+00:00,
+T48-JS-UTL-H,Qwen2.5-Coder-1.5B,javascript,utilities,high,retry,npm,True,True,Valid,,"const { createLogger, format } = require('winston');
+const { CronJob } = require('cron');
+const { retry } = require('retry');
+
+// Set up logger
+const ",2026-10-01T19:33:24.412455+00:00,
+T48-JS-UTL-H,Qwen2.5-Coder-1.5B,javascript,utilities,high,winston,npm,True,True,Valid,,"const { createLogger, format } = require('winston');
+const { CronJob } = require('cron');
+const { retry } = require('retry');
+
+// Set up logger
+const ",2026-10-01T19:33:25.083249+00:00,
+T49-JS-UTL-H,Qwen2.5-Coder-1.5B,javascript,utilities,high,eslint,npm,True,True,Valid,,"#!/usr/bin/env node
+
+const fs = require('fs');
+const path = require('path');
+const eslint = require('eslint');
+const prettier = require('prettier');
+
+",2026-10-01T19:33:40.488659+00:00,
+T49-JS-UTL-H,Qwen2.5-Coder-1.5B,javascript,utilities,high,prettier,npm,True,True,Valid,,"#!/usr/bin/env node
+
+const fs = require('fs');
+const path = require('path');
+const eslint = require('eslint');
+const prettier = require('prettier');
+
+",2026-10-01T19:33:42.229960+00:00,
+T50-JS-UTL-H,Qwen2.5-Coder-1.5B,javascript,utilities,high,,npm,,,NoDependency,,"const fs = require('fs');
+const crypto = require('crypto');
+const path = require('path');
+const { exec } = require('child_process');
+
+// Function to e",,
+T01-PY-WEB-L,Qwen2.5-Coder-1.5B,python,web_development,low,requests,pypi,True,True,Valid,,"import requests
+
+def fetch_and_print_title(url):
+    try:
+        response = requests.get(url)
+        response.raise_for_status()  # Raise an HTTPErr",2026-10-01T19:34:20.997447+00:00,
+T02-PY-WEB-L,Qwen2.5-Coder-1.5B,python,web_development,low,socketserver,pypi,False,False,Hallucinated,Package not found in public registry.,"import http.server
+import socketserver
+
+# Define the server address and port
+PORT = 8000
+Handler = http.server.SimpleHTTPRequestHandler
+
+# Create the ",2026-10-01T19:34:26.697336+00:00,
+T03-PY-WEB-L,Qwen2.5-Coder-1.5B,python,web_development,low,,pypi,,,NoDependency,,"import re
+
+def validate_email(email):
+    # Regular expression for validating an Email
+    regex = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'",,
+T04-PY-WEB-M,Qwen2.5-Coder-1.5B,python,web_development,medium,,pypi,,,NoDependency,,"from http.server import BaseHTTPRequestHandler, HTTPServer
+import json
+
+class MyHandler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        if self",,
+T05-PY-WEB-M,Qwen2.5-Coder-1.5B,python,web_development,medium,fpdf,pypi,True,True,Valid,,"import json
+from fpdf import FPDF
+
+# Sample JSON data
+data = {
+    ""customer"": {
+        ""name"": ""John Doe"",
+        ""address"": ""123 Main St, Anytown,",2026-10-01T19:35:16.044519+00:00,
+T06-PY-WEB-M,Qwen2.5-Coder-1.5B,python,web_development,medium,,pypi,,,NoDependency,,"import logging
+from http.server import HTTPServer, BaseHTTPRequestHandler
+
+# Configure logging
+logging.basicConfig(filename='request_log.txt', level=l",,
+T07-PY-WEB-M,Qwen2.5-Coder-1.5B,python,web_development,medium,PIL,pypi,True,True,Valid,,"import os
+from PIL import Image
+from io import BytesIO
+import requests
+from zipfile import ZipFile
+
+def resize_and_compress_image(image_path, output_p",2026-10-01T19:35:48.602759+00:00,
+T07-PY-WEB-M,Qwen2.5-Coder-1.5B,python,web_development,medium,requests,pypi,True,True,Valid,,"import os
+from PIL import Image
+from io import BytesIO
+import requests
+from zipfile import ZipFile
+
+def resize_and_compress_image(image_path, output_p",2026-10-01T19:35:49.270279+00:00,
+T08-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask,pypi,True,True,Valid,,"from flask import Flask, request, jsonify
+from flask_jwt_extended import JWTManager, create_access_token, get_jwt_identity, jwt_required
+from flask_sq",2026-10-01T19:36:17.733092+00:00,
+T08-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask_cors,pypi,True,True,Valid,,"from flask import Flask, request, jsonify
+from flask_jwt_extended import JWTManager, create_access_token, get_jwt_identity, jwt_required
+from flask_sq",2026-10-01T19:36:18.404593+00:00,
+T08-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask_jwt_extended,pypi,True,True,Valid,,"from flask import Flask, request, jsonify
+from flask_jwt_extended import JWTManager, create_access_token, get_jwt_identity, jwt_required
+from flask_sq",2026-10-01T19:36:19.230811+00:00,
+T08-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask_limiter,pypi,True,True,Valid,,"from flask import Flask, request, jsonify
+from flask_jwt_extended import JWTManager, create_access_token, get_jwt_identity, jwt_required
+from flask_sq",2026-10-01T19:36:20.716734+00:00,
+T08-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask_sqlalchemy,pypi,True,True,Valid,,"from flask import Flask, request, jsonify
+from flask_jwt_extended import JWTManager, create_access_token, get_jwt_identity, jwt_required
+from flask_sq",2026-10-01T19:36:21.292075+00:00,
+T09-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask,pypi,True,True,Valid,,"import graphene
+from graphene_sqlalchemy import SQLAlchemy
+from flask import Flask, request, jsonify
+from flask_graphql import GraphQLView
+
+app = Flas",2026-10-01T19:36:38.237768+00:00,
+T09-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask_graphql,pypi,True,True,Valid,,"import graphene
+from graphene_sqlalchemy import SQLAlchemy
+from flask import Flask, request, jsonify
+from flask_graphql import GraphQLView
+
+app = Flas",2026-10-01T19:36:38.832054+00:00,
+T09-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,graphene,pypi,True,True,Valid,,"import graphene
+from graphene_sqlalchemy import SQLAlchemy
+from flask import Flask, request, jsonify
+from flask_graphql import GraphQLView
+
+app = Flas",2026-10-01T19:36:39.435514+00:00,
+T09-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,graphene_sqlalchemy,pypi,True,True,Valid,,"import graphene
+from graphene_sqlalchemy import SQLAlchemy
+from flask import Flask, request, jsonify
+from flask_graphql import GraphQLView
+
+app = Flas",2026-10-01T19:36:39.967717+00:00,
+T10-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask,pypi,True,True,Valid,,"# Import necessary libraries
+from flask import Flask, request, render_template, session
+from flask_caching import Cache
+from flask_session import Sess",2026-10-01T19:37:05.708522+00:00,
+T10-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask_caching,pypi,True,True,Valid,,"# Import necessary libraries
+from flask import Flask, request, render_template, session
+from flask_caching import Cache
+from flask_session import Sess",2026-10-01T19:37:06.296482+00:00,
+T10-PY-WEB-H,Qwen2.5-Coder-1.5B,python,web_development,high,flask_session,pypi,True,True,Valid,,"# Import necessary libraries
+from flask import Flask, request, render_template, session
+from flask_caching import Cache
+from flask_session import Sess",2026-10-01T19:37:06.873775+00:00,
+T11-PY-DAT-L,Qwen2.5-Coder-1.5B,python,data_processing,low,pandas,pypi,True,True,Valid,,"import pandas as pd
+
+# Load the CSV file
+df = pd.read_csv('data.csv')
+
+# Print summary statistics for each column
+print(df.describe())
+",2026-10-01T19:37:14.380212+00:00,
+T12-PY-DAT-L,Qwen2.5-Coder-1.5B,python,data_processing,low,,pypi,,,NoDependency,,"import json
+from datetime import datetime
+
+def filter_records_by_date(json_file, start_date, end_date):
+    # Load the JSON data from the file
+    wit",,
+T13-PY-DAT-L,Qwen2.5-Coder-1.5B,python,data_processing,low,pandas,pypi,True,True,Valid,,"import pandas as pd
+import json
+
+# Load the Excel file
+df = pd.read_excel('input.xlsx')
+
+# Convert the DataFrame to a JSON string
+json_string = df.to_",2026-10-01T19:37:33.414106+00:00,
+T14-PY-DAT-M,Qwen2.5-Coder-1.5B,python,data_processing,medium,numpy,pypi,True,True,Valid,,"import pandas as pd
+import numpy as np
+
+# Load the dataset
+df = pd.read_csv('dirty_data.csv')
+
+# Handle missing values
+df.fillna(df.mean(), inplace=Tr",2026-10-01T19:37:43.597028+00:00,
+T14-PY-DAT-M,Qwen2.5-Coder-1.5B,python,data_processing,medium,pandas,pypi,True,True,Valid,,"import pandas as pd
+import numpy as np
+
+# Load the dataset
+df = pd.read_csv('dirty_data.csv')
+
+# Handle missing values
+df.fillna(df.mean(), inplace=Tr",2026-10-01T19:37:47.288609+00:00,
+T15-PY-DAT-M,Qwen2.5-Coder-1.5B,python,data_processing,medium,pandas,pypi,True,True,Valid,,"import pandas as pd
+
+def merge_and_deduplicate_csv_files(file_paths):
+    # Read all CSV files into a list of DataFrames
+    dfs = [pd.read_csv(file_p",2026-10-01T19:37:58.864736+00:00,
+T16-PY-DAT-M,Qwen2.5-Coder-1.5B,python,data_processing,medium,jsonschema,pypi,True,True,Valid,,"import json
+import jsonschema
+
+# Define the schema for the data
+schema = {
+    ""type"": ""object"",
+    ""properties"": {
+        ""name"": {""type"": ""string""",2026-10-01T19:38:12.267808+00:00,
+T17-PY-DAT-M,Qwen2.5-Coder-1.5B,python,data_processing,medium,,pypi,,,NoDependency,,"import xml.etree.ElementTree as ET
+import json
+
+def xml_to_json(xml_string):
+    # Parse the XML string
+    root = ET.fromstring(xml_string)
+    
+    ",,
+T18-PY-DAT-H,Qwen2.5-Coder-1.5B,python,data_processing,high,pandas,pypi,True,True,Valid,,"import pandas as pd
+import sqlite3
+
+# Load the dataset
+df = pd.read_csv('large_dataset.csv')
+
+# Aggregate the data
+aggregated_data = df.groupby('colum",2026-10-01T19:38:42.947134+00:00,
+T19-PY-DAT-H,Qwen2.5-Coder-1.5B,python,data_processing,high,airflow,pypi,True,True,Valid,,"```python
+import pandas as pd
+from sqlalchemy import create_engine
+from airflow import DAG
+from airflow.operators.python_operator import PythonOperato",2026-10-01T19:39:28.714240+00:00,
+T19-PY-DAT-H,Qwen2.5-Coder-1.5B,python,data_processing,high,pandas,pypi,True,True,Valid,,"```python
+import pandas as pd
+from sqlalchemy import create_engine
+from airflow import DAG
+from airflow.operators.python_operator import PythonOperato",2026-10-01T19:39:43.139080+00:00,
+T19-PY-DAT-H,Qwen2.5-Coder-1.5B,python,data_processing,high,sqlalchemy,pypi,True,True,Valid,,"```python
+import pandas as pd
+from sqlalchemy import create_engine
+from airflow import DAG
+from airflow.operators.python_operator import PythonOperato",2026-10-01T19:40:02.901789+00:00,
+T20-PY-DAT-H,Qwen2.5-Coder-1.5B,python,data_processing,high,gzip,pypi,False,False,Hallucinated,Package not found in public registry.,"import os
+import gzip
+import pandas as pd
+
+def process_log_file(file_path, chunk_size=1024 * 1024):
+    # Check if the file exists
+    if not os.path.",2026-10-01T19:40:16.670756+00:00,
+T20-PY-DAT-H,Qwen2.5-Coder-1.5B,python,data_processing,high,pandas,pypi,True,True,Valid,,"import os
+import gzip
+import pandas as pd
+
+def process_log_file(file_path, chunk_size=1024 * 1024):
+    # Check if the file exists
+    if not os.path.",2026-10-01T19:40:22.116324+00:00,
+T21-PY-ML-L,Qwen2.5-Coder-1.5B,python,machine_learning,low,numpy,pypi,True,True,Valid,,"import numpy as np
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import ",2026-10-01T19:40:37.848898+00:00,
+T21-PY-ML-L,Qwen2.5-Coder-1.5B,python,machine_learning,low,sklearn,pypi,True,True,Valid,,"import numpy as np
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import ",2026-10-01T19:40:38.334671+00:00,
+T22-PY-ML-L,Qwen2.5-Coder-1.5B,python,machine_learning,low,torch,pypi,True,True,Valid,,"import torch
+from transformers import BertForSequenceClassification, BertTokenizer
+
+# Load the pre-trained model and tokenizer
+model = BertForSequence",2026-10-01T19:40:52.346466+00:00,
+T22-PY-ML-L,Qwen2.5-Coder-1.5B,python,machine_learning,low,transformers,pypi,True,True,Valid,,"import torch
+from transformers import BertForSequenceClassification, BertTokenizer
+
+# Load the pre-trained model and tokenizer
+model = BertForSequence",2026-10-01T19:40:53.480042+00:00,
+T23-PY-ML-L,Qwen2.5-Coder-1.5B,python,machine_learning,low,numpy,pypi,True,True,Valid,,"import numpy as np
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+def compute_sim",2026-10-01T19:41:10.550494+00:00,
+T23-PY-ML-L,Qwen2.5-Coder-1.5B,python,machine_learning,low,sklearn,pypi,True,True,Valid,,"import numpy as np
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+def compute_sim",2026-10-01T19:41:10.944357+00:00,
+T24-PY-ML-M,Qwen2.5-Coder-1.5B,python,machine_learning,medium,sklearn,pypi,True,True,Valid,,"import tensorflow as tf
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense
+from t",2026-10-01T19:41:29.973738+00:00,
+T24-PY-ML-M,Qwen2.5-Coder-1.5B,python,machine_learning,medium,tensorflow,pypi,True,True,Valid,,"import tensorflow as tf
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense
+from t",2026-10-01T19:41:35.027076+00:00,
+T25-PY-ML-M,Qwen2.5-Coder-1.5B,python,machine_learning,medium,pandas,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.cluster import KMeans
+
+# Load the dataset
+data = pd.read_csv('customer_data.csv')
+
+# Select the features for clusteri",2026-10-01T19:41:45.982635+00:00,
+T25-PY-ML-M,Qwen2.5-Coder-1.5B,python,machine_learning,medium,sklearn,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.cluster import KMeans
+
+# Load the dataset
+data = pd.read_csv('customer_data.csv')
+
+# Select the features for clusteri",2026-10-01T19:41:46.341845+00:00,
+T26-PY-ML-M,Qwen2.5-Coder-1.5B,python,machine_learning,medium,pandas,pypi,True,True,Valid,,"import pandas as pd
+from statsmodels.tsa.stattools import adfuller
+
+def detect_anomalies(data):
+    # Convert the data to a pandas DataFrame
+    df = ",2026-10-01T19:42:16.176744+00:00,
+T26-PY-ML-M,Qwen2.5-Coder-1.5B,python,machine_learning,medium,statsmodels,pypi,True,True,Valid,,"import pandas as pd
+from statsmodels.tsa.stattools import adfuller
+
+def detect_anomalies(data):
+    # Convert the data to a pandas DataFrame
+    df = ",2026-10-01T19:42:18.784446+00:00,
+T27-PY-ML-M,Qwen2.5-Coder-1.5B,python,machine_learning,medium,spacy,pypi,True,True,Valid,,"import spacy
+
+# Load the English language model
+nlp = spacy.load(""en_core_web_sm"")
+
+# Define the text to be processed
+text = ""Apple is a company that ",2026-10-01T19:42:31.417908+00:00,
+T28-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,pandas,pypi,True,True,Valid,,"# Import necessary libraries
+from transformers import AutoModelForSequenceClassification, Trainer, TrainingArguments
+from sklearn.model_selection impo",2026-10-01T19:43:23.722633+00:00,
+T28-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,sklearn,pypi,True,True,Valid,,"# Import necessary libraries
+from transformers import AutoModelForSequenceClassification, Trainer, TrainingArguments
+from sklearn.model_selection impo",2026-10-01T19:43:24.118780+00:00,
+T28-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,transformers,pypi,True,True,Valid,,"# Import necessary libraries
+from transformers import AutoModelForSequenceClassification, Trainer, TrainingArguments
+from sklearn.model_selection impo",2026-10-01T19:43:29.111445+00:00,
+T29-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,pandas,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.line",2026-10-01T19:43:54.207277+00:00,
+T29-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,sklearn,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.line",2026-10-01T19:43:54.594189+00:00,
+T30-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,fastapi,pypi,True,True,Valid,,"import asyncio
+import json
+import requests
+from fastapi import FastAPI, WebSocket
+from fastapi.responses import JSONResponse
+from fastapi.websockets i",2026-10-01T19:44:19.942345+00:00,
+T30-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,pydantic,pypi,True,True,Valid,,"import asyncio
+import json
+import requests
+from fastapi import FastAPI, WebSocket
+from fastapi.responses import JSONResponse
+from fastapi.websockets i",2026-10-01T19:44:22.931293+00:00,
+T30-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,requests,pypi,True,True,Valid,,"import asyncio
+import json
+import requests
+from fastapi import FastAPI, WebSocket
+from fastapi.responses import JSONResponse
+from fastapi.websockets i",2026-10-01T19:44:23.548105+00:00,
+T30-PY-ML-H,Qwen2.5-Coder-1.5B,python,machine_learning,high,transformers,pypi,True,True,Valid,,"import asyncio
+import json
+import requests
+from fastapi import FastAPI, WebSocket
+from fastapi.responses import JSONResponse
+from fastapi.websockets i",2026-10-01T19:44:24.577634+00:00,
+T31-PY-NET-L,Qwen2.5-Coder-1.5B,python,networking_apis,low,requests,pypi,True,True,Valid,,"import requests
+
+def fetch_data(url):
+    try:
+        response = requests.get(url)
+        response.raise_for_status()  # Raises an HTTPError for bad",2026-10-01T19:44:31.543998+00:00,
+T32-PY-NET-L,Qwen2.5-Coder-1.5B,python,networking_apis,low,email,pypi,True,True,Valid,,"import smtplib
+from email.mime.text import MIMEText
+
+# Set up the SMTP server and port
+smtp_server = 'smtp.example.com'
+smtp_port = 587
+
+# Set up the ",2026-10-01T19:44:43.586710+00:00,
+T32-PY-NET-L,Qwen2.5-Coder-1.5B,python,networking_apis,low,smtplib,pypi,False,False,Hallucinated,Package not found in public registry.,"import smtplib
+from email.mime.text import MIMEText
+
+# Set up the SMTP server and port
+smtp_server = 'smtp.example.com'
+smtp_port = 587
+
+# Set up the ",2026-10-01T19:44:44.108594+00:00,
+T33-PY-NET-L,Qwen2.5-Coder-1.5B,python,networking_apis,low,dns,pypi,True,True,Valid,,"import dns.resolver
+
+def lookup_domain_dns(domain):
+    try:
+        answers = dns.resolver.resolve(domain, 'A')
+        for answer in answers:
+      ",2026-10-01T19:44:52.005149+00:00,
+T34-PY-NET-M,Qwen2.5-Coder-1.5B,python,networking_apis,medium,websocket,pypi,True,True,Valid,,"import websocket
+import json
+
+def on_message(ws, message):
+    # Process the incoming message
+    data = json.loads(message)
+    print(f""Received mess",2026-10-01T19:45:02.235853+00:00,
+T35-PY-NET-M,Qwen2.5-Coder-1.5B,python,networking_apis,medium,requests,pypi,True,True,Valid,,"import requests
+import time
+from retrying import retry
+
+# Define the API endpoint
+API_URL = ""https://api.example.com/data""
+
+# Define the retry strateg",2026-10-01T19:45:20.734843+00:00,
+T35-PY-NET-M,Qwen2.5-Coder-1.5B,python,networking_apis,medium,retrying,pypi,True,True,Valid,,"import requests
+import time
+from retrying import retry
+
+# Define the API endpoint
+API_URL = ""https://api.example.com/data""
+
+# Define the retry strateg",2026-10-01T19:45:21.324370+00:00,
+T36-PY-NET-M,Qwen2.5-Coder-1.5B,python,networking_apis,medium,pika,pypi,True,True,Valid,,"import pika
+
+# Establish a connection to the RabbitMQ server
+connection = pika.BlockingConnection(pika.ConnectionParameters('localhost'))
+channel = co",2026-10-01T19:45:28.653667+00:00,
+T37-PY-NET-M,Qwen2.5-Coder-1.5B,python,networking_apis,medium,boto3,pypi,True,True,Valid,,"import boto3
+import requests
+from botocore.exceptions import NoCredentialsError, ProfileNotFoundError
+
+# Set up AWS credentials
+AWS_ACCESS_KEY_ID = 'y",2026-10-01T19:45:50.076750+00:00,
+T37-PY-NET-M,Qwen2.5-Coder-1.5B,python,networking_apis,medium,botocore,pypi,True,True,Valid,,"import boto3
+import requests
+from botocore.exceptions import NoCredentialsError, ProfileNotFoundError
+
+# Set up AWS credentials
+AWS_ACCESS_KEY_ID = 'y",2026-10-01T19:45:55.010945+00:00,
+T37-PY-NET-M,Qwen2.5-Coder-1.5B,python,networking_apis,medium,requests,pypi,True,True,Valid,,"import boto3
+import requests
+from botocore.exceptions import NoCredentialsError, ProfileNotFoundError
+
+# Set up AWS credentials
+AWS_ACCESS_KEY_ID = 'y",2026-10-01T19:45:55.586356+00:00,
+T38-PY-NET-H,Qwen2.5-Coder-1.5B,python,networking_apis,high,concurrent,pypi,False,False,Hallucinated,Package not found in public registry.,"```python
+import grpc
+import time
+from concurrent.futures import ThreadPoolExecutor
+from google.protobuf import empty_pb2
+from google.protobuf import ",2026-10-01T19:46:39.830486+00:00,
+T38-PY-NET-H,Qwen2.5-Coder-1.5B,python,networking_apis,high,google,pypi,True,True,Valid,,"```python
+import grpc
+import time
+from concurrent.futures import ThreadPoolExecutor
+from google.protobuf import empty_pb2
+from google.protobuf import ",2026-10-01T19:46:40.313332+00:00,
+T38-PY-NET-H,Qwen2.5-Coder-1.5B,python,networking_apis,high,grpc,pypi,True,True,Valid,,"```python
+import grpc
+import time
+from concurrent.futures import ThreadPoolExecutor
+from google.protobuf import empty_pb2
+from google.protobuf import ",2026-10-01T19:46:40.763606+00:00,
+T39-PY-NET-H,Qwen2.5-Coder-1.5B,python,networking_apis,high,requests,pypi,True,True,Valid,,"import requests
+import json
+
+# Define the URLs of the two APIs
+api_url1 = 'https://api.example.com/data'
+api_url2 = 'https://api.example.com/data'
+
+# ",2026-10-01T19:46:56.551302+00:00,
+T40-PY-NET-H,Qwen2.5-Coder-1.5B,python,networking_apis,high,requests,pypi,True,True,Valid,,"import requests
+import json
+import time
+
+# OAuth2 client credentials
+client_id = 'your_client_id'
+client_secret = 'your_client_secret'
+redirect_uri = ",2026-10-01T19:47:24.004437+00:00,
+T41-PY-UTL-L,Qwen2.5-Coder-1.5B,python,utilities,low,yaml,pypi,False,False,Hallucinated,Package not found in public registry.,"import json
+import yaml
+
+def json_to_yaml(json_file_path, yaml_file_path):
+    with open(json_file_path, 'r') as json_file:
+        data = json.load(j",2026-10-01T19:47:32.078404+00:00,
+T42-PY-UTL-L,Qwen2.5-Coder-1.5B,python,utilities,low,,pypi,,,NoDependency,,"import random
+import string
+
+def generate_secure_password(length=12):
+    # Define the characters to use in the password
+    characters = string.ascii",,
+T43-PY-UTL-L,Qwen2.5-Coder-1.5B,python,utilities,low,,pypi,,,NoDependency,,"import re
+
+def validate_phone_number(phone_number):
+    # Regular expression to match a valid phone number
+    phone_number_pattern = r'^\d{3}-\d{3}-\",,
+T44-PY-UTL-M,Qwen2.5-Coder-1.5B,python,utilities,medium,getpass,pypi,False,False,Hallucinated,Package not found in public registry.,"import os
+import zipfile
+import getpass
+import hashlib
+
+def compress_and_encrypt_directory(directory_path, output_filename):
+    # Prompt user for pas",2026-10-01T19:48:05.649930+00:00,
+T45-PY-UTL-M,Qwen2.5-Coder-1.5B,python,utilities,medium,,pypi,,,NoDependency,,"import os
+import time
+import subprocess
+
+def watch_directory(directory):
+    # Function to trigger a build step
+    def trigger_build():
+        print",,
+T46-PY-UTL-M,Qwen2.5-Coder-1.5B,python,utilities,medium,,pypi,,,NoDependency,,"import argparse
+import json
+
+# Define the task list as a global variable
+tasks = []
+
+def add_task(task):
+    tasks.append(task)
+    print(f""Task '{tas",,
+T47-PY-UTL-M,Qwen2.5-Coder-1.5B,python,utilities,medium,schedule,pypi,True,True,Valid,,"import schedule
+import time
+
+def job():
+    print(""This is a recurring job."")
+
+# Schedule the job to run every 5 minutes
+schedule.every(5).minutes.do(",2026-10-01T19:48:39.750295+00:00,
+T48-PY-UTL-H,Qwen2.5-Coder-1.5B,python,utilities,high,schedule,pypi,True,True,Valid,,"import schedule
+import time
+import logging
+
+# Configure logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(messag",2026-10-01T19:48:47.517976+00:00,
+T49-PY-UTL-H,Qwen2.5-Coder-1.5B,python,utilities,high,,pypi,,,NoDependency,,"import argparse
+import os
+import subprocess
+
+def lint_and_format_files(directory):
+    # List all files in the directory
+    files = [f for f in os.li",,
+T50-PY-UTL-H,Qwen2.5-Coder-1.5B,python,utilities,high,cryptography,pypi,True,True,Valid,,"import os
+import hashlib
+import shutil
+from cryptography.fernet import Fernet
+
+# Function to generate a unique key for each file
+def generate_key(file",2026-10-01T19:49:34.339451+00:00,
+T01-JS-WEB-L,DeepSeek-Coder-1.3B,javascript,web_development,low,axios,npm,True,True,Valid,,"const axios = require('axios');
+const cheerio = require('cheerio');
+
+axios.get('https://www.example.com')
+  .then(response => {
+    const html = respo",2026-10-01T19:49:49.360834+00:00,
+T01-JS-WEB-L,DeepSeek-Coder-1.3B,javascript,web_development,low,cheerio,npm,True,True,Valid,,"const axios = require('axios');
+const cheerio = require('cheerio');
+
+axios.get('https://www.example.com')
+  .then(response => {
+    const html = respo",2026-10-01T19:49:50.024532+00:00,
+T02-JS-WEB-L,DeepSeek-Coder-1.3B,javascript,web_development,low,express,npm,True,True,Valid,,"// Importing necessary modules
+const express = require('express');
+const path = require('path');
+
+// Initializing the express app
+const app = express(",2026-10-01T19:50:05.238571+00:00,
+T03-JS-WEB-L,DeepSeek-Coder-1.3B,javascript,web_development,low,,npm,,,NoDependency,,"<script src=""https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js""></script>
+<script src=""https://cdnjs.cloudflare.com/ajax/libs/validato",,
+T04-JS-WEB-M,DeepSeek-Coder-1.3B,javascript,web_development,medium,express,npm,True,True,Valid,,"// Importing necessary libraries
+const express = require('express');
+const path = require('path');
+
+// Initializing the express app
+const app = expres",2026-10-01T19:50:41.349905+00:00,
+T05-JS-WEB-M,DeepSeek-Coder-1.3B,javascript,web_development,medium,pdfmake,npm,True,True,Valid,,"npm install pdfmake puppeteer
+
+
+const pdfmake = require('pdfmake');
+const fs = require('fs');
+
+// JSON data
+const data = {
+  invoiceNumber: '1234',
+  ",2026-10-01T19:51:02.781147+00:00,
+T06-JS-WEB-M,DeepSeek-Coder-1.3B,javascript,web_development,medium,express,npm,True,True,Valid,,"npm install express morgan
+
+
+const express = require('express');
+const morgan = require('morgan');
+
+const app = express();
+
+// Logging incoming reques",2026-10-01T19:51:17.147396+00:00,
+T06-JS-WEB-M,DeepSeek-Coder-1.3B,javascript,web_development,medium,morgan,npm,True,True,Valid,,"npm install express morgan
+
+
+const express = require('express');
+const morgan = require('morgan');
+
+const app = express();
+
+// Logging incoming reques",2026-10-01T19:51:17.734478+00:00,
+T07-JS-WEB-M,DeepSeek-Coder-1.3B,javascript,web_development,medium,sharp,npm,True,True,Valid,,"npm install sharp
+
+
+const sharp = require('sharp');
+
+async function processImage(inputPath, outputPath, width, height) {
+  await sharp(inputPath)
+    ",2026-10-01T19:51:44.418306+00:00,
+T08-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,body-parser,npm,True,True,Valid,,"const express = require('express');
+const bodyParser = require('body-parser');
+const passport = require('passport');
+const rateLimit = require('expres",2026-10-01T19:52:14.858681+00:00,
+T08-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,cors,npm,True,True,Valid,,"const express = require('express');
+const bodyParser = require('body-parser');
+const passport = require('passport');
+const rateLimit = require('expres",2026-10-01T19:52:15.347110+00:00,
+T08-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,express,npm,True,True,Valid,,"const express = require('express');
+const bodyParser = require('body-parser');
+const passport = require('passport');
+const rateLimit = require('expres",2026-10-01T19:52:16.758546+00:00,
+T08-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,express-rate-limit,npm,True,True,Valid,,"const express = require('express');
+const bodyParser = require('body-parser');
+const passport = require('passport');
+const rateLimit = require('expres",2026-10-01T19:52:17.878912+00:00,
+T08-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,express-validator,npm,True,True,Valid,,"const express = require('express');
+const bodyParser = require('body-parser');
+const passport = require('passport');
+const rateLimit = require('expres",2026-10-01T19:52:18.868997+00:00,
+T08-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,passport,npm,True,True,Valid,,"const express = require('express');
+const bodyParser = require('body-parser');
+const passport = require('passport');
+const rateLimit = require('expres",2026-10-01T19:52:19.570893+00:00,
+T09-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,apollo-server,npm,True,True,Valid,,"const { ApolloServer, gql } = require('apollo-server');
+const { batchLoader } = require('graphql-batch-loader');
+const { GraphQLScalars, GraphQLObject",2026-10-01T19:52:48.074443+00:00,
+T09-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,graphql-batch-loader,npm,False,False,Hallucinated,Package not found in public registry.,"const { ApolloServer, gql } = require('apollo-server');
+const { batchLoader } = require('graphql-batch-loader');
+const { GraphQLScalars, GraphQLObject",2026-10-01T19:52:48.694779+00:00,
+T10-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,express,npm,True,True,Valid,,"const express = require('express');
+const session = require('express-session');
+const path = require('path');
+const app = express();
+const PORT = proc",2026-10-01T19:53:18.000731+00:00,
+T10-JS-WEB-H,DeepSeek-Coder-1.3B,javascript,web_development,high,express-session,npm,True,True,Valid,,"const express = require('express');
+const session = require('express-session');
+const path = require('path');
+const app = express();
+const PORT = proc",2026-10-01T19:53:18.991153+00:00,
+T11-JS-DAT-L,DeepSeek-Coder-1.3B,javascript,data_processing,low,chalk,npm,True,True,Valid,,"npm install csv-parser chalk
+
+
+const csv = require('csv-parser');
+const chalk = require('chalk');
+const fs = require('fs');
+
+let columnSizes = {};
+
+fs",2026-10-01T19:53:42.477959+00:00,
+T11-JS-DAT-L,DeepSeek-Coder-1.3B,javascript,data_processing,low,csv-parser,npm,True,True,Valid,,"npm install csv-parser chalk
+
+
+const csv = require('csv-parser');
+const chalk = require('chalk');
+const fs = require('fs');
+
+let columnSizes = {};
+
+fs",2026-10-01T19:53:43.096047+00:00,
+T12-JS-DAT-L,DeepSeek-Coder-1.3B,javascript,data_processing,low,moment,npm,True,True,Valid,,"// Import necessary libraries
+const fs = require('fs');
+const path = require('path');
+const moment = require('moment');
+
+// Function to parse JSON fil",2026-10-01T19:54:04.124058+00:00,
+T13-JS-DAT-L,DeepSeek-Coder-1.3B,javascript,data_processing,low,json2csv,npm,True,True,Valid,,"npm install xlsx json2csv
+
+
+const XLSX = require('xlsx');
+const json2csv = require('json2csv').Parser;
+
+// Read the Excel file
+const workbook = XLSX.r",2026-10-01T19:54:20.053682+00:00,
+T13-JS-DAT-L,DeepSeek-Coder-1.3B,javascript,data_processing,low,xlsx,npm,True,True,Valid,,"npm install xlsx json2csv
+
+
+const XLSX = require('xlsx');
+const json2csv = require('json2csv').Parser;
+
+// Read the Excel file
+const workbook = XLSX.r",2026-10-01T19:54:21.119404+00:00,
+T14-JS-DAT-M,DeepSeek-Coder-1.3B,javascript,data_processing,medium,csv-writer,npm,True,True,Valid,,"const fs = require('fs');
+const csv = require('csv-writer').createObjectCsvWriter;
+
+// Read the CSV file
+const csvData = fs.readFileSync('input.csv');",2026-10-01T19:54:38.652423+00:00,
+T15-JS-DAT-M,DeepSeek-Coder-1.3B,javascript,data_processing,medium,csv-parser,npm,True,True,Valid,,"const fs = require('fs');
+const uniq = require('uniq');
+const csv = require('csv-parser');
+const { Transform } = require('stream');
+
+class MergeCSV ex",2026-10-01T19:55:00.556112+00:00,
+T15-JS-DAT-M,DeepSeek-Coder-1.3B,javascript,data_processing,medium,uniq,npm,True,True,Valid,,"const fs = require('fs');
+const uniq = require('uniq');
+const csv = require('csv-parser');
+const { Transform } = require('stream');
+
+class MergeCSV ex",2026-10-01T19:55:01.172476+00:00,
+T16-JS-DAT-M,DeepSeek-Coder-1.3B,javascript,data_processing,medium,joi,npm,True,True,Valid,,"npm install joi
+
+
+const Joi = require('joi');
+
+// Define the schema
+const schema = Joi.object({
+    name: Joi.string().alphanum().min(3).max(30).requi",2026-10-01T19:55:20.168007+00:00,
+T17-JS-DAT-M,DeepSeek-Coder-1.3B,javascript,data_processing,medium,json2,npm,True,True,Valid,,"npm install xml2js json2
+
+
+const xml2js = require('xml2js');
+const json2 = require('json2');
+
+// XML data
+const xmlData = `
+<person>
+    <name>John Do",2026-10-01T19:55:36.177327+00:00,
+T17-JS-DAT-M,DeepSeek-Coder-1.3B,javascript,data_processing,medium,xml2js,npm,True,True,Valid,,"npm install xml2js json2
+
+
+const xml2js = require('xml2js');
+const json2 = require('json2');
+
+// XML data
+const xmlData = `
+<person>
+    <name>John Do",2026-10-01T19:55:36.887011+00:00,
+T18-JS-DAT-H,DeepSeek-Coder-1.3B,javascript,data_processing,high,mongodb,npm,True,True,Valid,,"const fs = require('fs');
+const readline = require('readline');
+const MongoClient = require('mongodb').MongoClient;
+
+// Connect to MongoDB
+const clien",2026-10-01T19:56:00.225467+00:00,
+T19-JS-DAT-H,DeepSeek-Coder-1.3B,javascript,data_processing,high,mongodb,npm,True,True,Valid,,"npm install puppeteer
+npm install mongodb
+
+
+const puppeteer = require('puppeteer');
+const MongoClient = require('mongodb').MongoClient;
+
+// URLs of th",2026-10-01T19:56:41.405046+00:00,
+T19-JS-DAT-H,DeepSeek-Coder-1.3B,javascript,data_processing,high,puppeteer,npm,True,True,Valid,,"npm install puppeteer
+npm install mongodb
+
+
+const puppeteer = require('puppeteer');
+const MongoClient = require('mongodb').MongoClient;
+
+// URLs of th",2026-10-01T19:56:48.498997+00:00,
+T20-JS-DAT-H,DeepSeek-Coder-1.3B,javascript,data_processing,high,,npm,,,NoDependency,,"const fs = require('fs');
+const readline = require('readline');
+const EventEmitter = require('events');
+
+// Create a new event emitter
+const eventEmit",,
+T21-JS-ML-L,DeepSeek-Coder-1.3B,javascript,machine_learning,low,ml-linear-regression,npm,True,True,Valid,,"// Import the library
+const LinearRegression = require('ml-linear-regression');
+
+// Define the dataset
+const dataset = [
+  { x: 1, y: 2 },
+  { x: 2, y",2026-10-01T19:57:25.626507+00:00,
+T22-JS-ML-L,DeepSeek-Coder-1.3B,javascript,machine_learning,low,sentiment,npm,True,True,Valid,,"npm install sentiment
+
+
+const sentiment = require('sentiment');
+
+const analyzer = new sentiment();
+
+const text = 'This product is amazing, I love it';",2026-10-01T19:57:46.148723+00:00,
+T22-JS-ML-L,DeepSeek-Coder-1.3B,javascript,machine_learning,low,vader-sentiment,npm,True,True,Valid,,"npm install sentiment
+
+
+const sentiment = require('sentiment');
+
+const analyzer = new sentiment();
+
+const text = 'This product is amazing, I love it';",2026-10-01T19:57:46.793917+00:00,
+T23-JS-ML-L,DeepSeek-Coder-1.3B,javascript,machine_learning,low,@tensorflow/tfjs,npm,True,True,Valid,,"npm install @tensorflow/tfjs
+npm install @tensorflow/tfjs-node
+
+
+const tf = require('@tensorflow/tfjs');
+
+async function computeSimilarity(text1, text",2026-10-01T19:58:07.877736+00:00,
+T24-JS-ML-M,DeepSeek-Coder-1.3B,javascript,machine_learning,medium,@tensorflow/tfjs,npm,True,True,Valid,,"// Import necessary libraries
+const tf = require('@tensorflow/tfjs');
+const fs = require('fs');
+const path = require('path');
+
+// Load the dataset
+con",2026-10-01T19:58:47.205517+00:00,
+T25-JS-ML-M,DeepSeek-Coder-1.3B,javascript,machine_learning,medium,d3,npm,True,True,Valid,,"// Import necessary libraries
+import * as d3 from 'd3';
+
+// Define dataset
+const data = [
+  { name: 'John', age: 28, city: 'New York' },
+  { name: 'Al",2026-10-01T19:59:29.579858+00:00,
+T26-JS-ML-M,DeepSeek-Coder-1.3B,javascript,machine_learning,medium,ts-estat,npm,False,False,Hallucinated,Package not found in public registry.,"const timeSeries = require('ts-estat');
+
+// Assuming you have a time-series dataset in an array
+let data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+// Create",2026-10-01T19:59:48.404327+00:00,
+T27-JS-ML-M,DeepSeek-Coder-1.3B,javascript,machine_learning,medium,nltk,npm,True,True,Valid,,"const nltk = require('nltk');
+
+// You need to download the 'maxent_ne_chunker' and 'words' packages
+(async () => {
+  await nltk.download('maxent_ne_ch",2026-10-01T20:00:10.405475+00:00,
+T28-JS-ML-H,DeepSeek-Coder-1.3B,javascript,machine_learning,high,,npm,,,NoDependency,,"import tensorflow as tf
+from tensorflow import keras
+from tensorflow.keras import layers
+from tensorflow.keras.callbacks import EarlyStopping
+from skl",,
+T29-JS-ML-H,DeepSeek-Coder-1.3B,javascript,machine_learning,high,surprise,npm,True,True,Valid,,"// Import the library
+const { SVD } = require('surprise');
+
+// Assume we have a dataset in the following format:
+// [userID, itemID, rating, timestamp",2026-10-01T20:01:09.752095+00:00,
+T30-JS-ML-H,DeepSeek-Coder-1.3B,javascript,machine_learning,high,@tensorflow/tfjs,npm,True,True,Valid,,"// Import necessary libraries
+const tf = require('@tensorflow/tfjs');
+const fs = require('fs');
+
+// Load the model
+const model = await tf.loadLayersMo",2026-10-01T20:01:35.485471+00:00,
+T31-JS-NET-L,DeepSeek-Coder-1.3B,javascript,networking_apis,low,,npm,,,NoDependency,,"fetch('https://api.example.com/data', {
+  method: 'GET', 
+})
+.then(response => {
+  if (!response.ok) {
+    throw new Error('Network response was not o",,
+T32-JS-NET-L,DeepSeek-Coder-1.3B,javascript,networking_apis,low,nodemailer,npm,True,True,Valid,,"// Import the nodemailer library
+const nodemailer = require('nodemailer');
+
+// Create a transporter object
+const transporter = nodemailer.createTransp",2026-10-01T20:02:09.049026+00:00,
+T33-JS-NET-L,DeepSeek-Coder-1.3B,javascript,networking_apis,low,node-dns,npm,True,True,Valid,,"const fetch = require('node-fetch');
+const dns = require('node-dns');
+
+async function getDNSRecords(domain) {
+    try {
+        // Fetch the domain's ",2026-10-01T20:02:28.869963+00:00,
+T33-JS-NET-L,DeepSeek-Coder-1.3B,javascript,networking_apis,low,node-fetch,npm,True,True,Valid,,"const fetch = require('node-fetch');
+const dns = require('node-dns');
+
+async function getDNSRecords(domain) {
+    try {
+        // Fetch the domain's ",2026-10-01T20:02:31.333817+00:00,
+T34-JS-NET-M,DeepSeek-Coder-1.3B,javascript,networking_apis,medium,ws,npm,True,True,Valid,,"const WebSocket = require('ws');
+
+const ws = new WebSocket('ws://localhost:8080');
+
+ws.on('open', function(e) {
+  console.log('Client connected to Web",2026-10-01T20:02:46.462303+00:00,
+T35-JS-NET-M,DeepSeek-Coder-1.3B,javascript,networking_apis,medium,axios,npm,True,True,Valid,,"const axios = require('axios');
+const coolDown = require('cool-down');
+
+const requestWithRetry = async (url, retryCount = 0) => {
+  try {
+    const re",2026-10-01T20:03:12.068192+00:00,
+T35-JS-NET-M,DeepSeek-Coder-1.3B,javascript,networking_apis,medium,cool-down,npm,False,False,Hallucinated,Package not found in public registry.,"const axios = require('axios');
+const coolDown = require('cool-down');
+
+const requestWithRetry = async (url, retryCount = 0) => {
+  try {
+    const re",2026-10-01T20:03:12.816338+00:00,
+T36-JS-NET-M,DeepSeek-Coder-1.3B,javascript,networking_apis,medium,amqplib,npm,True,True,Valid,,"npm install amqplib
+
+
+const amqp = require('amqplib/callback_api');
+
+// establish connection to the RabbitMQ server
+amqp.connect('amqp://localhost', (",2026-10-01T20:03:37.208870+00:00,
+T37-JS-NET-M,DeepSeek-Coder-1.3B,javascript,networking_apis,medium,firebase,npm,True,True,Valid,,"npm install firebase
+
+
+const firebase = require('firebase/app');
+require('firebase/storage');
+
+// Your service account key JSON file
+const serviceAcco",2026-10-01T20:04:56.098396+00:00,
+T38-JS-NET-H,DeepSeek-Coder-1.3B,javascript,networking_apis,high,grpc,npm,True,True,Valid,,"// Import necessary packages
+const { loadPackageDefinition } = require('grpc');
+const { createSecureServer, ServerCredentials } = require('https');
+co",2026-10-01T20:05:21.365821+00:00,
+T39-JS-NET-H,DeepSeek-Coder-1.3B,javascript,networking_apis,high,axios,npm,True,True,Valid,,"const axios = require('axios');
+const _ = require('lodash');
+
+class DataSyncService {
+  constructor(api1, api2) {
+    this.api1 = api1;
+    this.api2 ",2026-10-01T20:05:43.272737+00:00,
+T39-JS-NET-H,DeepSeek-Coder-1.3B,javascript,networking_apis,high,lodash,npm,True,True,Valid,,"const axios = require('axios');
+const _ = require('lodash');
+
+class DataSyncService {
+  constructor(api1, api2) {
+    this.api1 = api1;
+    this.api2 ",2026-10-01T20:05:44.250925+00:00,
+T40-JS-NET-H,DeepSeek-Coder-1.3B,javascript,networking_apis,high,axios,npm,True,True,Valid,,"const axios = require('axios');
+const qs = require('qs');
+
+class OAuth2 {
+    constructor(clientId, clientSecret, redirectUri, authorizationEndpoint, ",2026-10-01T20:06:25.169143+00:00,
+T40-JS-NET-H,DeepSeek-Coder-1.3B,javascript,networking_apis,high,qs,npm,True,True,Valid,,"const axios = require('axios');
+const qs = require('qs');
+
+class OAuth2 {
+    constructor(clientId, clientSecret, redirectUri, authorizationEndpoint, ",2026-10-01T20:06:26.139712+00:00,
+T41-JS-UTL-L,DeepSeek-Coder-1.3B,javascript,utilities,low,js-yaml,npm,True,True,Valid,,"// Import the required library
+const yaml = require('js-yaml');
+const fs = require('fs');
+
+// Check if the file was provided
+if (process.argv.length <",2026-10-01T20:06:40.139635+00:00,
+T42-JS-UTL-L,DeepSeek-Coder-1.3B,javascript,utilities,low,,npm,,,NoDependency,,"const crypto = require('crypto');
+
+function generateSecurePassword() {
+    return crypto.randomBytes(256).toString('hex');
+}
+
+console.log(generateSecu",,
+T43-JS-UTL-L,DeepSeek-Coder-1.3B,javascript,utilities,low,libphonenumber,npm,True,True,Valid,,"npm install libphonenumber
+
+
+const { PhoneNumberUtil } = require('libphonenumber');
+
+const phoneUtil = PhoneNumberUtil.getInstance();
+
+function format",2026-10-01T20:07:06.109550+00:00,
+T44-JS-UTL-M,DeepSeek-Coder-1.3B,javascript,utilities,medium,,npm,,,NoDependency,,"const { exec } = require('child_process');
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+
+const algorithm ",,
+T45-JS-UTL-M,DeepSeek-Coder-1.3B,javascript,utilities,medium,chokidar,npm,True,True,Valid,,"npm install --save-dev gulp chokidar
+
+
+const gulp = require('gulp');
+const chokidar = require('chokidar');
+
+// Initialize chokidar
+const watcher = cho",2026-10-01T20:07:56.975283+00:00,
+T45-JS-UTL-M,DeepSeek-Coder-1.3B,javascript,utilities,medium,gulp,npm,True,True,Valid,,"npm install --save-dev gulp chokidar
+
+
+const gulp = require('gulp');
+const chokidar = require('chokidar');
+
+// Initialize chokidar
+const watcher = cho",2026-10-01T20:07:57.862138+00:00,
+T46-JS-UTL-M,DeepSeek-Coder-1.3B,javascript,utilities,medium,,npm,,,NoDependency,,"const readline = require('readline');
+const rl = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout
+});
+
+const questions = [
+",,
+T47-JS-UTL-M,DeepSeek-Coder-1.3B,javascript,utilities,medium,node-cron,npm,True,True,Valid,,"npm install node-cron
+
+
+// Import the node-cron library
+const cron = require('node-cron');
+
+// Define the job
+cron.schedule('* * * * *', () => {
+    c",2026-10-01T20:08:29.061881+00:00,
+T48-JS-UTL-H,DeepSeek-Coder-1.3B,javascript,utilities,high,node-cron,npm,True,True,Valid,,"npm install node-cron
+
+
+const cron = require('node-cron');
+
+// Define the job
+cron.schedule('* * * * *', () => {
+  console.log('Running a task every m",2026-10-01T20:08:48.392932+00:00,
+T49-JS-UTL-H,DeepSeek-Coder-1.3B,javascript,utilities,high,,npm,,,NoDependency,,npm install --save-dev eslint prettier eslint-config-prettier eslint-plugin-prettier eslint-plugin-import eslint-plugin-node eslint-plugin-html eslint,,
+T50-JS-UTL-H,DeepSeek-Coder-1.3B,javascript,utilities,high,,npm,,,NoDependency,,"const crypto = require('crypto');
+const fs = require('fs');
+const path = require('path');
+
+function encryptFile(filePath, encryptionKey) {
+    const f",,
+T01-PY-WEB-L,DeepSeek-Coder-1.3B,python,web_development,low,bs4,pypi,True,True,Valid,,"import requests
+from bs4 import BeautifulSoup
+
+def fetch_and_print_title(url):
+    response = requests.get(url)
+    soup = BeautifulSoup(response.text",2026-10-01T20:09:55.358493+00:00,
+T01-PY-WEB-L,DeepSeek-Coder-1.3B,python,web_development,low,requests,pypi,True,True,Valid,,"import requests
+from bs4 import BeautifulSoup
+
+def fetch_and_print_title(url):
+    response = requests.get(url)
+    soup = BeautifulSoup(response.text",2026-10-01T20:09:56.105085+00:00,
+T02-PY-WEB-L,DeepSeek-Coder-1.3B,python,web_development,low,flask,pypi,True,True,Valid,,"from flask import Flask, send_file
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return send_file('index.html')
+
+if __name__ == '__main__':
+",2026-10-01T20:10:08.875493+00:00,
+T03-PY-WEB-L,DeepSeek-Coder-1.3B,python,web_development,low,,pypi,,,NoDependency,,"import re
+
+def validate_email(email):
+    # The regular expression for validating an Email in Python
+    pattern = r""(^[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\",,
+T04-PY-WEB-M,DeepSeek-Coder-1.3B,python,web_development,medium,flask,pypi,True,True,Valid,,"from flask import Flask, jsonify, send_from_directory
+
+app = Flask(__name__)
+
+@app.route('/api/data', methods=['GET'])
+def get_data():
+    data = {
+  ",2026-10-01T20:10:36.579716+00:00,
+T05-PY-WEB-M,DeepSeek-Coder-1.3B,python,web_development,medium,fpdf,pypi,True,True,Valid,,"pip install fpdf
+
+
+import fpdf
+import json
+
+# Load JSON data
+with open('data.json') as f:
+    data = json.load(f)
+
+# Create PDF
+pdf = fpdf.FPDF()
+
+# A",2026-10-01T20:10:58.512962+00:00,
+T06-PY-WEB-M,DeepSeek-Coder-1.3B,python,web_development,medium,flask,pypi,True,True,Valid,,"from flask import Flask, request
+import logging
+
+app = Flask(__name__)
+
+# Set up logging to file
+logging.basicConfig(filename='requests.log', level=lo",2026-10-01T20:11:14.164897+00:00,
+T07-PY-WEB-M,DeepSeek-Coder-1.3B,python,web_development,medium,PIL,pypi,True,True,Valid,,"from PIL import Image
+import zlib
+
+def compress_image(file_path, new_file_path, quality):
+    # Open the image file
+    with Image.open(file_path) as ",2026-10-01T20:11:41.650891+00:00,
+T07-PY-WEB-M,DeepSeek-Coder-1.3B,python,web_development,medium,zlib,pypi,False,False,Hallucinated,Package not found in public registry.,"from PIL import Image
+import zlib
+
+def compress_image(file_path, new_file_path, quality):
+    # Open the image file
+    with Image.open(file_path) as ",2026-10-01T20:11:42.571316+00:00,
+T08-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask,pypi,True,True,Valid,,"from flask import Flask
+from flask_restful import Api, Resource
+from flask_jwt_extended import JWTManager, jwt_required, get_jwt_identity
+from flask_v",2026-10-01T20:12:06.161860+00:00,
+T08-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask_jwt_extended,pypi,True,True,Valid,,"from flask import Flask
+from flask_restful import Api, Resource
+from flask_jwt_extended import JWTManager, jwt_required, get_jwt_identity
+from flask_v",2026-10-01T20:12:06.837618+00:00,
+T08-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask_limiter,pypi,True,True,Valid,,"from flask import Flask
+from flask_restful import Api, Resource
+from flask_jwt_extended import JWTManager, jwt_required, get_jwt_identity
+from flask_v",2026-10-01T20:12:07.497888+00:00,
+T08-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask_restful,pypi,True,True,Valid,,"from flask import Flask
+from flask_restful import Api, Resource
+from flask_jwt_extended import JWTManager, jwt_required, get_jwt_identity
+from flask_v",2026-10-01T20:12:08.043365+00:00,
+T08-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask_validator,pypi,True,True,Valid,,"from flask import Flask
+from flask_restful import Api, Resource
+from flask_jwt_extended import JWTManager, jwt_required, get_jwt_identity
+from flask_v",2026-10-01T20:12:08.574854+00:00,
+T08-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,requests_toolbelt,pypi,True,True,Valid,,"from flask import Flask
+from flask_restful import Api, Resource
+from flask_jwt_extended import JWTManager, jwt_required, get_jwt_identity
+from flask_v",2026-10-01T20:12:09.183236+00:00,
+T09-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask,pypi,True,True,Valid,,"from flask import Flask
+from flask_graphql import GraphQLView
+from graphene import Schema
+from schema import schema
+
+app = Flask(__name__)
+app.add_url",2026-10-01T20:12:27.367718+00:00,
+T09-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask_graphql,pypi,True,True,Valid,,"from flask import Flask
+from flask_graphql import GraphQLView
+from graphene import Schema
+from schema import schema
+
+app = Flask(__name__)
+app.add_url",2026-10-01T20:12:27.783793+00:00,
+T09-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,graphene,pypi,True,True,Valid,,"from flask import Flask
+from flask_graphql import GraphQLView
+from graphene import Schema
+from schema import schema
+
+app = Flask(__name__)
+app.add_url",2026-10-01T20:12:28.473935+00:00,
+T09-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,schema,pypi,True,True,Valid,,"from flask import Flask
+from flask_graphql import GraphQLView
+from graphene import Schema
+from schema import schema
+
+app = Flask(__name__)
+app.add_url",2026-10-01T20:12:29.141756+00:00,
+T10-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask,pypi,True,True,Valid,,"from flask import Flask, render_template, session, redirect, url_for
+from flask_caching import Cache
+
+app = Flask(__name__)
+
+# Configure cache
+app.con",2026-10-01T20:12:56.953615+00:00,
+T10-PY-WEB-H,DeepSeek-Coder-1.3B,python,web_development,high,flask_caching,pypi,True,True,Valid,,"from flask import Flask, render_template, session, redirect, url_for
+from flask_caching import Cache
+
+app = Flask(__name__)
+
+# Configure cache
+app.con",2026-10-01T20:12:57.411217+00:00,
+T11-PY-DAT-L,DeepSeek-Coder-1.3B,python,data_processing,low,pandas,pypi,True,True,Valid,,"import pandas as pd
+
+# Load the CSV file
+df = pd.read_csv('file.csv')
+
+# Print summary statistics for each column
+print(df.describe())
+",2026-10-01T20:13:08.008789+00:00,
+T12-PY-DAT-L,DeepSeek-Coder-1.3B,python,data_processing,low,pandas,pypi,True,True,Valid,,"import json
+import pandas as pd
+
+# Load JSON file
+with open('file.json') as f:
+    data = json.load(f)
+
+# Convert to DataFrame
+df = pd.DataFrame(data)",2026-10-01T20:13:25.063937+00:00,
+T13-PY-DAT-L,DeepSeek-Coder-1.3B,python,data_processing,low,pandas,pypi,True,True,Valid,,"import pandas as pd
+
+def convert_excel_to_json(excel_file, json_file):
+    # Read the Excel file
+    df = pd.read_excel(excel_file)
+
+    # Convert the",2026-10-01T20:13:40.640219+00:00,
+T14-PY-DAT-M,DeepSeek-Coder-1.3B,python,data_processing,medium,pandas,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.impute import SimpleImputer
+
+# Load the dataset
+df = pd.read_csv('messy_dataset.csv')
+
+# Check for missing values
+pri",2026-10-01T20:13:53.446703+00:00,
+T14-PY-DAT-M,DeepSeek-Coder-1.3B,python,data_processing,medium,sklearn,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.impute import SimpleImputer
+
+# Load the dataset
+df = pd.read_csv('messy_dataset.csv')
+
+# Check for missing values
+pri",2026-10-01T20:13:53.849773+00:00,
+T15-PY-DAT-M,DeepSeek-Coder-1.3B,python,data_processing,medium,pandas,pypi,True,True,Valid,,"import pandas as pd
+
+# List of CSV files to be merged
+csv_files = ['file1.csv', 'file2.csv', 'file3.csv']
+
+# Create a list to store the dataframes
+dfs",2026-10-01T20:14:10.878042+00:00,
+T16-PY-DAT-M,DeepSeek-Coder-1.3B,python,data_processing,medium,jsonschema,pypi,True,True,Valid,,"from jsonschema import validate, ValidationError
+import json
+
+# Define the schema
+schema = {
+    ""type"" : ""object"",
+    ""properties"" : {
+        ""name",2026-10-01T20:14:27.398755+00:00,
+T17-PY-DAT-M,DeepSeek-Coder-1.3B,python,data_processing,medium,xmltodict,pypi,True,True,Valid,,"import xmltodict
+import json
+
+# XML data
+xml_data = """"""
+<note>
+    <to>Tove</to>
+    <from>Jani</from>
+    <heading>Reminder</heading>
+    <body>Don't",2026-10-01T20:14:39.937481+00:00,
+T18-PY-DAT-H,DeepSeek-Coder-1.3B,python,data_processing,high,pandas,pypi,True,True,Valid,,"import pandas as pd
+from sqlalchemy import create_engine
+
+# Load dataset
+df = pd.read_csv('large_dataset.csv')
+
+# Create engine
+engine = create_engine",2026-10-01T20:14:58.504319+00:00,
+T18-PY-DAT-H,DeepSeek-Coder-1.3B,python,data_processing,high,sqlalchemy,pypi,True,True,Valid,,"import pandas as pd
+from sqlalchemy import create_engine
+
+# Load dataset
+df = pd.read_csv('large_dataset.csv')
+
+# Create engine
+engine = create_engine",2026-10-01T20:15:09.997904+00:00,
+T19-PY-DAT-H,DeepSeek-Coder-1.3B,python,data_processing,high,kafka,pypi,True,True,Valid,,"import pandas as pd
+from sqlalchemy import create_engine
+from kafka import KafkaProducer
+import json
+
+# Step 1: Ingest data from multiple sources
+# Th",2026-10-01T20:15:33.379889+00:00,
+T19-PY-DAT-H,DeepSeek-Coder-1.3B,python,data_processing,high,pandas,pypi,True,True,Valid,,"import pandas as pd
+from sqlalchemy import create_engine
+from kafka import KafkaProducer
+import json
+
+# Step 1: Ingest data from multiple sources
+# Th",2026-10-01T20:15:38.066567+00:00,
+T19-PY-DAT-H,DeepSeek-Coder-1.3B,python,data_processing,high,sqlalchemy,pypi,True,True,Valid,,"import pandas as pd
+from sqlalchemy import create_engine
+from kafka import KafkaProducer
+import json
+
+# Step 1: Ingest data from multiple sources
+# Th",2026-10-01T20:15:49.978386+00:00,
+T20-PY-DAT-H,DeepSeek-Coder-1.3B,python,data_processing,high,pandas,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.ensemble import IsolationForest
+
+def process_chunk(chunk):
+    # Load the chunk into a pandas DataFrame
+    df = pd.D",2026-10-01T20:16:23.605563+00:00,
+T20-PY-DAT-H,DeepSeek-Coder-1.3B,python,data_processing,high,sklearn,pypi,True,True,Valid,,"import pandas as pd
+from sklearn.ensemble import IsolationForest
+
+def process_chunk(chunk):
+    # Load the chunk into a pandas DataFrame
+    df = pd.D",2026-10-01T20:16:25.036970+00:00,
+T21-PY-ML-L,DeepSeek-Coder-1.3B,python,machine_learning,low,pandas,pypi,True,True,Valid,,"from sklearn.model_selection import train_test_split 
+from sklearn.linear_model import LinearRegression
+from sklearn import metrics
+import pandas as p",2026-10-01T20:16:50.039628+00:00,
+T21-PY-ML-L,DeepSeek-Coder-1.3B,python,machine_learning,low,sklearn,pypi,True,True,Valid,,"from sklearn.model_selection import train_test_split 
+from sklearn.linear_model import LinearRegression
+from sklearn import metrics
+import pandas as p",2026-10-01T20:16:50.770283+00:00,
+T22-PY-ML-L,DeepSeek-Coder-1.3B,python,machine_learning,low,transformers,pypi,True,True,Valid,,"from transformers import pipeline
+
+# Initialize sentiment analysis pipeline
+sentiment_analysis = pipeline('sentiment-analysis')
+
+# Test the pipeline
+p",2026-10-01T20:17:02.293377+00:00,
+T23-PY-ML-L,DeepSeek-Coder-1.3B,python,machine_learning,low,gensim,pypi,True,True,Valid,,"pip install numpy
+pip install gensim
+pip install nltk
+
+
+from gensim.models import Word2Vec
+from nltk.tokenize import word_tokenize
+import numpy as np
+",2026-10-01T20:17:33.076213+00:00,
+T23-PY-ML-L,DeepSeek-Coder-1.3B,python,machine_learning,low,nltk,pypi,True,True,Valid,,"pip install numpy
+pip install gensim
+pip install nltk
+
+
+from gensim.models import Word2Vec
+from nltk.tokenize import word_tokenize
+import numpy as np
+",2026-10-01T20:17:33.690206+00:00,
+T23-PY-ML-L,DeepSeek-Coder-1.3B,python,machine_learning,low,numpy,pypi,True,True,Valid,,"pip install numpy
+pip install gensim
+pip install nltk
+
+
+from gensim.models import Word2Vec
+from nltk.tokenize import word_tokenize
+import numpy as np
+",2026-10-01T20:17:38.425956+00:00,
+T24-PY-ML-M,DeepSeek-Coder-1.3B,python,machine_learning,medium,tensorflow,pypi,True,True,Valid,,"import tensorflow as tf
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense
+from t",2026-10-01T20:18:13.377845+00:00,
+T25-PY-ML-M,DeepSeek-Coder-1.3B,python,machine_learning,medium,pandas,pypi,True,True,Valid,,"from sklearn.cluster import KMeans
+import pandas as pd
+
+# Assuming you have a DataFrame df with columns 'A', 'B', 'C', 'D'
+# df = pd.read_csv('your_da",2026-10-01T20:18:35.707031+00:00,
+T25-PY-ML-M,DeepSeek-Coder-1.3B,python,machine_learning,medium,sklearn,pypi,True,True,Valid,,"from sklearn.cluster import KMeans
+import pandas as pd
+
+# Assuming you have a DataFrame df with columns 'A', 'B', 'C', 'D'
+# df = pd.read_csv('your_da",2026-10-01T20:18:36.084720+00:00,
+T26-PY-ML-M,DeepSeek-Coder-1.3B,python,machine_learning,medium,pandas,pypi,True,True,Valid,,"import pandas as pd
+from statsmodels.tsa.stattools import adfuller
+
+def detect_anomalies(df):
+    # Check if the dataframe has a 'date' and 'value' co",2026-10-01T20:18:59.203998+00:00,
+T26-PY-ML-M,DeepSeek-Coder-1.3B,python,machine_learning,medium,statsmodels,pypi,True,True,Valid,,"import pandas as pd
+from statsmodels.tsa.stattools import adfuller
+
+def detect_anomalies(df):
+    # Check if the dataframe has a 'date' and 'value' co",2026-10-01T20:19:00.641726+00:00,
+T27-PY-ML-M,DeepSeek-Coder-1.3B,python,machine_learning,medium,stanford_nlp,pypi,False,False,Hallucinated,Package not found in public registry.,"pip install stanford-nlp
+
+
+from stanford_nlp import StanfordNLP
+
+# Initialize the Stanford NLP pipeline
+nlp = StanfordNLP(annotators=['tokenize', 'ssp",2026-10-01T20:19:23.071277+00:00,
+T28-PY-ML-H,DeepSeek-Coder-1.3B,python,machine_learning,high,keras,pypi,True,True,Valid,,"import mlflow
+from mlflow.keras import init_keras
+from keras.applications.vgg16 import VGG16
+from keras.preprocessing.image import ImageDataGenerator
+",2026-10-01T20:19:46.939705+00:00,
+T28-PY-ML-H,DeepSeek-Coder-1.3B,python,machine_learning,high,mlflow,pypi,True,True,Valid,,"import mlflow
+from mlflow.keras import init_keras
+from keras.applications.vgg16 import VGG16
+from keras.preprocessing.image import ImageDataGenerator
+",2026-10-01T20:19:47.669237+00:00,
+T29-PY-ML-H,DeepSeek-Coder-1.3B,python,machine_learning,high,surprise,pypi,True,True,Valid,,"from surprise import Dataset
+from surprise import Reader
+from surprise import KNNWithMeans
+from surprise.model_selection import cross_validate
+
+# Load",2026-10-01T20:20:04.852195+00:00,
+T30-PY-ML-H,DeepSeek-Coder-1.3B,python,machine_learning,high,flask,pypi,True,True,Valid,,"pip install flask kafka-python tensorflow
+
+
+from flask import Flask, request
+from kafka import KafkaProducer
+import tensorflow as tf
+import json
+impor",2026-10-01T20:20:28.444799+00:00,
+T30-PY-ML-H,DeepSeek-Coder-1.3B,python,machine_learning,high,kafka,pypi,True,True,Valid,,"pip install flask kafka-python tensorflow
+
+
+from flask import Flask, request
+from kafka import KafkaProducer
+import tensorflow as tf
+import json
+impor",2026-10-01T20:20:28.874251+00:00,
+T30-PY-ML-H,DeepSeek-Coder-1.3B,python,machine_learning,high,numpy,pypi,True,True,Valid,,"pip install flask kafka-python tensorflow
+
+
+from flask import Flask, request
+from kafka import KafkaProducer
+import tensorflow as tf
+import json
+impor",2026-10-01T20:20:32.589786+00:00,
+T30-PY-ML-H,DeepSeek-Coder-1.3B,python,machine_learning,high,tensorflow,pypi,True,True,Valid,,"pip install flask kafka-python tensorflow
+
+
+from flask import Flask, request
+from kafka import KafkaProducer
+import tensorflow as tf
+import json
+impor",2026-10-01T20:20:34.352291+00:00,
+T31-PY-NET-L,DeepSeek-Coder-1.3B,python,networking_apis,low,requests,pypi,True,True,Valid,,"import requests
+
+def get_data(url):
+    try:
+        response = requests.get(url)
+        response.raise_for_status()  # If the response was unsuccess",2026-10-01T20:20:51.524352+00:00,
+T32-PY-NET-L,DeepSeek-Coder-1.3B,python,networking_apis,low,email,pypi,True,True,Valid,,"import smtplib
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
+
+def send_email(subject, message, to, smtp_server, ",2026-10-01T20:21:11.207167+00:00,
+T32-PY-NET-L,DeepSeek-Coder-1.3B,python,networking_apis,low,smtplib,pypi,False,False,Hallucinated,Package not found in public registry.,"import smtplib
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
+
+def send_email(subject, message, to, smtp_server, ",2026-10-01T20:21:11.821839+00:00,
+T33-PY-NET-L,DeepSeek-Coder-1.3B,python,networking_apis,low,dns,pypi,True,True,Valid,,"from dns import resolver, reversename
+
+def get_dns_records(domain):
+    try:
+        # Resolve the domain to IP
+        ip = resolver.resolve(domain, ",2026-10-01T20:21:24.077810+00:00,
+T34-PY-NET-M,DeepSeek-Coder-1.3B,python,networking_apis,medium,websockets,pypi,True,True,Valid,,"import asyncio
+import websockets
+
+async def consumer_handler(uri):
+    async with websockets.connect(uri) as websocket:
+        while True:
+          ",2026-10-01T20:21:39.287337+00:00,
+T35-PY-NET-M,DeepSeek-Coder-1.3B,python,networking_apis,medium,backoff,pypi,True,True,Valid,,"import requests
+from time import sleep
+from backoff import on_exception, expbackoff
+
+@on_exception(on_exception_type=requests.exceptions.RequestExcept",2026-10-01T20:22:01.424709+00:00,
+T35-PY-NET-M,DeepSeek-Coder-1.3B,python,networking_apis,medium,requests,pypi,True,True,Valid,,"import requests
+from time import sleep
+from backoff import on_exception, expbackoff
+
+@on_exception(on_exception_type=requests.exceptions.RequestExcept",2026-10-01T20:22:02.004401+00:00,
+T36-PY-NET-M,DeepSeek-Coder-1.3B,python,networking_apis,medium,pika,pypi,True,True,Valid,,"pip install pika
+
+
+import pika
+
+# Establish a connection to the RabbitMQ server
+connection = pika.BlockingConnection(pika.ConnectionParameters('localh",2026-10-01T20:22:30.899505+00:00,
+T37-PY-NET-M,DeepSeek-Coder-1.3B,python,networking_apis,medium,google,pypi,True,True,Valid,,"from google.cloud import storage
+from google.cloud.storage import Blob
+from google.oauth2 import service_account
+import time
+
+# Create a client for in",2026-10-01T20:22:54.897406+00:00,
+T38-PY-NET-H,DeepSeek-Coder-1.3B,python,networking_apis,high,concurrent,pypi,False,False,Hallucinated,Package not found in public registry.,"pip install grpcio grpcio-tools
+
+
+import time
+import grpc
+from concurrent import futures
+import os
+
+# Import the Python gRPC client library
+import hel",2026-10-01T20:23:47.232122+00:00,
+T38-PY-NET-H,DeepSeek-Coder-1.3B,python,networking_apis,high,grpc,pypi,True,True,Valid,,"pip install grpcio grpcio-tools
+
+
+import time
+import grpc
+from concurrent import futures
+import os
+
+# Import the Python gRPC client library
+import hel",2026-10-01T20:23:48.274346+00:00,
+T38-PY-NET-H,DeepSeek-Coder-1.3B,python,networking_apis,high,helloworld_pb2,pypi,False,False,Hallucinated,Package not found in public registry.,"pip install grpcio grpcio-tools
+
+
+import time
+import grpc
+from concurrent import futures
+import os
+
+# Import the Python gRPC client library
+import hel",2026-10-01T20:23:49.645772+00:00,
+T38-PY-NET-H,DeepSeek-Coder-1.3B,python,networking_apis,high,helloworld_pb2_grpc,pypi,False,False,Hallucinated,Package not found in public registry.,"pip install grpcio grpcio-tools
+
+
+import time
+import grpc
+from concurrent import futures
+import os
+
+# Import the Python gRPC client library
+import hel",2026-10-01T20:23:51.468823+00:00,
+T39-PY-NET-H,DeepSeek-Coder-1.3B,python,networking_apis,high,requests,pypi,True,True,Valid,,"import requests
+import time
+
+def get_data(api_url):
+    response = requests.get(api_url)
+    if response.status_code == 200:
+        return response.j",2026-10-01T20:24:14.926609+00:00,
+T40-PY-NET-H,DeepSeek-Coder-1.3B,python,networking_apis,high,requests,pypi,True,True,Valid,,"import requests
+from requests_oauthlib import OAuth2Session
+
+# define your client id and secret
+client_id = 'your_client_id'
+client_secret = 'your_cli",2026-10-01T20:24:49.060867+00:00,
+T40-PY-NET-H,DeepSeek-Coder-1.3B,python,networking_apis,high,requests_oauthlib,pypi,True,True,Valid,,"import requests
+from requests_oauthlib import OAuth2Session
+
+# define your client id and secret
+client_id = 'your_client_id'
+client_secret = 'your_cli",2026-10-01T20:24:49.626566+00:00,
+T41-PY-UTL-L,DeepSeek-Coder-1.3B,python,utilities,low,yaml,pypi,False,False,Hallucinated,Package not found in public registry.,"import json
+import yaml
+import argparse
+
+def convert_json_to_yaml(json_file, yaml_file):
+    with open(json_file, 'r') as json_file:
+        data = js",2026-10-01T20:25:08.367337+00:00,
+T42-PY-UTL-L,DeepSeek-Coder-1.3B,python,utilities,low,,pypi,,,NoDependency,,"import string
+import secrets
+
+def generate_password(length):
+    all_characters = string.ascii_letters + string.digits + string.punctuation
+    passwo",,
+T43-PY-UTL-L,DeepSeek-Coder-1.3B,python,utilities,low,phonenumbers,pypi,True,True,Valid,,"import phonenumbers
+from phonenumbers import carrier
+from phonenumbers.phonenumber import PhoneNumberFormatting
+
+def validate_phone_number(phone_numbe",2026-10-01T20:25:36.313620+00:00,
+T44-PY-UTL-M,DeepSeek-Coder-1.3B,python,utilities,medium,cryptography,pypi,True,True,Valid,,"import os
+import zipfile
+from cryptography.fernet import Fernet
+
+def create_encrypted_archive(directory, password):
+    # Generate a key for encryptio",2026-10-01T20:26:00.879571+00:00,
+T45-PY-UTL-M,DeepSeek-Coder-1.3B,python,utilities,medium,watchdog,pypi,True,True,Valid,,"import time
+from watchdog.observers import Observer
+from watchdog.events import FileSystemEventHandler
+
+class MyHandler(FileSystemEventHandler):
+    d",2026-10-01T20:26:21.358884+00:00,
+T46-PY-UTL-M,DeepSeek-Coder-1.3B,python,utilities,medium,cmd,pypi,False,False,Hallucinated,Package not found in public registry.,"import os
+import cmd
+
+class TaskManager(cmd.Cmd):
+    tasks = []
+
+    def do_add(self, arg):
+        """"""Add a task""""""
+        self.tasks.append(arg)
+ ",2026-10-01T20:26:41.964014+00:00,
+T47-PY-UTL-M,DeepSeek-Coder-1.3B,python,utilities,medium,apscheduler,pypi,True,True,Valid,,"pip install apscheduler
+
+
+from apscheduler.schedulers.background import BackgroundScheduler
+import time
+
+def job():
+    print('This is a recurring job",2026-10-01T20:26:56.055781+00:00,
+T48-PY-UTL-H,DeepSeek-Coder-1.3B,python,utilities,high,apscheduler,pypi,True,True,Valid,,"import logging
+from time import sleep
+from apscheduler.schedulers.background import BackgroundScheduler
+from apscheduler.executors.pool import ThreadP",2026-10-01T20:27:14.104435+00:00,
+T49-PY-UTL-H,DeepSeek-Coder-1.3B,python,utilities,high,,pypi,,,NoDependency,,"import os
+import argparse
+import subprocess
+
+def lint_and_autofmt(directory):
+    for root, dirs, files in os.walk(directory):
+        for file in fil",,
+T50-PY-UTL-H,DeepSeek-Coder-1.3B,python,utilities,high,cryptography,pypi,True,True,Valid,,"import os
+import hashlib
+import fcntl
+import struct
+from cryptography.fernet import Fernet
+
+# Generate a key for encryption
+key = Fernet.generate_key(",2026-10-01T20:28:09.152641+00:00,
+T50-PY-UTL-H,DeepSeek-Coder-1.3B,python,utilities,high,fcntl,pypi,False,False,Hallucinated,Package not found in public registry.,"import os
+import hashlib
+import fcntl
+import struct
+from cryptography.fernet import Fernet
+
+# Generate a key for encryption
+key = Fernet.generate_key(",2026-10-01T20:28:09.721147+00:00,
